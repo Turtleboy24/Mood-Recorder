@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reflect | Daily Mood Log</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="app-container">
+        <header>
+            <div class="date-display" id="dateDisplay"></div>
+            <h1>How are you feeling?</h1>
+            <p class="subtitle">Take a moment to reflect on your day.</p>
+        </header>
+        
+        <main>
+            <div class="mood-selection" id="moodSelection">
+                <!-- Moods will be injected here by JS -->
+            </div>
+
+            <div class="reflection-card hidden" id="reflectionCard">
+                <div class="feedback-header">
+                    <div id="selectedMoodIcon" class="selected-mood-icon"></div>
+                    <div class="feedback-content">
+                        <h2 id="feedbackTitle"></h2>
+                        <p id="feedbackText"></p>
+                    </div>
+                </div>
+                
+                <div class="input-group">
+                    <label for="reflectionInput">Why do you feel this way?</label>
+                    <textarea id="reflectionInput" placeholder="I'm feeling this way because..."></textarea>
+                </div>
+
+                <div class="action-buttons">
+                    <button id="cancelBtn" class="btn btn-secondary">Cancel</button>
+                    <button id="logBtn" class="btn btn-primary">Save Entry</button>
+                </div>
+            </div>
+
+            <div class="history-section">
+                <div class="history-header">
+                    <h3>Recent Entries</h3>
+                    <button id="clearHistoryBtn" class="btn-text">Clear</button>
+                </div>
+                <div class="history-list" id="historyList">
+                    <!-- History items will be injected here -->
+                    <div class="empty-state">No entries yet. Start by logging your mood!</div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
